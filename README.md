@@ -1,5 +1,9 @@
 # Mahima Mohokar — Portfolio
 
+🔗 **Live site:** https://mahima-mohokar.github.io
+
+# Mahima Mohokar — Portfolio
+
 React + TypeScript + Vite + Tailwind CSS + Framer Motion + Lucide icons.
 Dark theme with a lavender accent; fonts: Syne, Plus Jakarta Sans, JetBrains Mono (self-hosted).
 
